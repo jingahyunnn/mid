@@ -1,6 +1,9 @@
+// 1. book.h파일에 book class를 인라인으로 구현하려고 합니다. 다음을 확인하여 위 코드를 변경하여 book.h파일을 완성해보세요. 
+// 1-1. 헤더가드, 전처리지시자를 넣으세요.
 #pragma once
 #include <iostream>
 #include <string>
+// 1-2. 본인이름학번의 네임스페이스안에 book class를 정의하세요.
 namespace jingahyun2693303
 {
 class book
@@ -20,6 +23,7 @@ class book
     {
         if (price < 0 || price > 50000)
         {
+// 1-3. testID와 testPrice 함수에서 잘못된 부분이 있으면 수정해보세요. 
             std::cout << "Invalid book price\n";
             std::exit(1);
         }
