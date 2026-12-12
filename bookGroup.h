@@ -1,3 +1,5 @@
+// 2. bookGroup.h파일에 bookGroup class를 인라인으로 구현하려고 합니다. 다음을 확인하여 bookGroup.h파일을 완성해보세요.  
+// 2-1. 헤더가드, 전처리지시자를 넣으세요.
 #pragma once
 #include <"book.h">
 #include <array>
@@ -5,7 +7,7 @@ static
 
 // 2-2. 상수 max(maxBook)를 100으로 선언합니다.
 const int max{100};
-
+// 2-3. 본인이름학번의 네임스페이스안에 bookGroup class를 정의하세요.
 namespace jingahyun2693303//{}꼭 붙여야함
 {
     class bookGroup
